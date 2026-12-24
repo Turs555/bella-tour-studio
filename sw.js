@@ -1,4 +1,4 @@
-const CACHE_NAME = 'studio-index-C-8yqIof';
+const CACHE_NAME = 'studio-index-zoZ4P2zj';
 self.addEventListener('install', () => {
   self.skipWaiting();
 });
